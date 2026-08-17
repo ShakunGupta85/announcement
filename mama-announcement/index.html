@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>You're Going to Be a Mama Soon! 💕</title>
+  <meta name="description" content="A special announcement: You're going to be a Mama soon!" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body class="theme-pastel">
+  <!-- Floating decorative elements -->
+  <div class="floating-hearts" id="hearts"></div>
+  <div class="floating-notes" id="notes"></div>
+
+  <!-- Theme switcher -->
+  <div class="theme-switcher">
+    <button class="theme-btn active" data-theme="pastel" title="Pastel Dream">🌸</button>
+    <button class="theme-btn" data-theme="soft-pink" title="Soft Pink">💗</button>
+    <button class="theme-btn" data-theme="dreamy-blue" title="Dreamy Blue">💙</button>
+    <button class="theme-btn" data-theme="golden" title="Golden Glow">✨</button>
+  </div>
+
+  <!-- Main content -->
+  <main class="container">
+    <div class="card">
+      <div class="badge">Special Announcement</div>
+      
+      <h1 class="title">
+        <span class="line1">You're going to be</span>
+        <span class="line2">a Mama soon!</span>
+      </h1>
+
+      <p class="subtitle">
+        A tiny miracle is on the way…  
+        Get ready for the most beautiful chapter of your life 💕
+      </p>
+
+      <div class="emoji-row">
+        <span class="bounce">🍼</span>
+        <span class="bounce delay-1">👶</span>
+        <span class="bounce delay-2">💕</span>
+        <span class="bounce delay-3">🌙</span>
+        <span class="bounce delay-4">⭐</span>
+      </div>
+
+      <div class="music-controls">
+        <button id="playMusic" class="music-btn" aria-label="Play soft lullaby">
+          <span class="icon">🎵</span>
+          <span class="label">Play Soft Lullaby</span>
+        </button>
+        <button id="stopMusic" class="music-btn secondary" aria-label="Stop music" style="display:none;">
+          <span class="icon">🔇</span>
+          <span class="label">Stop</span>
+        </button>
+      </div>
+
+      <p class="footer-note">
+        With all our love & excitement ✨
+      </p>
+    </div>
+  </main>
+
+  <!-- Confetti canvas -->
+  <canvas id="confetti"></canvas>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
